@@ -19,7 +19,7 @@ Build and launch a complete, free small-business website (1:1 appointments, grou
 
 ### Install as an Agent Skill (Claude Code, Cursor, Codex, Gemini CLI)
 ```bash
-npx skills add paakcmd/flexisite-mcp
+npx skills add flexisite-io/flexisite-mcp
 ```
 
 ### Claude Code CLI
