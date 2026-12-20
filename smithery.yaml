@@ -1,0 +1,13 @@
+# Smithery configuration for FlexiSite Instant Website Builder MCP
+runtime: remote
+url: https://flexisite.io/api/mcp/build
+transport: streamable-http
+name: flexisite-website-builder
+displayName: FlexiSite — Instant Website, Booking & Shop Builder
+description: Build a live small-business website (booking, courts, shop, WhatsApp/LINE, Stripe) in 1 call. Free, no API key.
+homepage: https://flexisite.io/build-with-ai
+icon: https://flexisite.io/logo.png
+auth:
+  required: false
+  oauth2:
+    protectedResourceMetadata: https://flexisite.io/.well-known/oauth-protected-resource

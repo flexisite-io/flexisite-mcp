@@ -1,0 +1,25 @@
+{
+  "$schema": "https://glama.ai/mcp/schemas/server.json",
+  "name": "FlexiSite — Instant Business Website Builder",
+  "description": "Build and launch a live small-business website (booking, sports courts, online shop, WhatsApp/LINE, Stripe) in 1 tool call — $0/month, no API key required.",
+  "homepage": "https://flexisite.io/build-with-ai",
+  "repository": "https://github.com/flexisite/flexisite-mcp",
+  "transport": "streamable-http",
+  "endpoint": "https://flexisite.io/api/mcp/build",
+  "authentication": {
+    "required": false,
+    "optionalOAuth2": "https://flexisite.io/.well-known/oauth-authorization-server"
+  },
+  "categories": [
+    "website-builder",
+    "ecommerce",
+    "scheduling",
+    "small-business"
+  ],
+  "maintainers": [
+    {
+      "name": "FlexiSite",
+      "url": "https://flexisite.io"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "name": "@flexisite/mcp",
+  "mcpName": "io.flexisite/site-builder",
+  "version": "2.1.0",
+  "description": "MCP server & Agent Skill for FlexiSite — build and launch a live small-business website (booking, courts, shop, WhatsApp/LINE, Stripe) in 1 tool call with zero login.",
+  "license": "MIT",
+  "type": "module",
+  "bin": {
+    "flexisite-mcp": "./bin/flexisite-mcp.mjs"
+  },
+  "files": [
+    "bin/",
+    "skills/",
+    "server.json",
+    "README.md"
+  ],
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "agent-skills",
+    "website-builder",
+    "booking",
+    "ecommerce",
+    "small-business",
+    "stripe",
+    "flexisite"
+  ],
+  "homepage": "https://flexisite.io/build-with-ai",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/paakcmd/flexisite-mcp"
+  }
+}
