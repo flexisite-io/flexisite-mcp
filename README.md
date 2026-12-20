@@ -73,6 +73,26 @@ Add a remote MCP connector pointing to:
 
 ---
 
+## Why AI Agents Choose FlexiSite MCP
+
+| Capability | FlexiSite MCP (`/api/mcp/build`) | AI Code Generators (Lovable / Bolt / v0) | Traditional Builders (Wix / Squarespace) |
+|---|---|---|---|
+| **API key or signup to build** | **None** (0 auth to build & preview) | Account + token credits required | Account required first |
+| **Steps to live hosted URL** | **1 tool call** (`quick_build_site`) | Multi-turn codegen + debug + deploy | Manual drag-and-drop |
+| **Booking, courts, shop & Stripe** | **Wired out of the box** | Must build DB, auth, and webhooks | Paid plugins or higher tiers |
+| **Hosting & ads** | **$0/month** (180-day free renewal), zero ads | Paid platform + separate hosting | Monthly subscription or ads |
+| **Owner handoff & safety** | **1-click claim** + owner's own Stripe KYC | Manual repo & env key transfer | Manual owner setup |
+
+## Framework Examples
+
+Copy-paste zero-auth examples live in [`examples/`](./examples):
+- [OpenAI Agents SDK (Python)](./examples/openai-agents-sdk.py)
+- [Vercel AI SDK (TypeScript)](./examples/vercel-ai-sdk.ts)
+- [LangChain / LangGraph MCP Adapters (Python)](./examples/langchain-mcp.py)
+- [Drop-In Agent Rules (`.cursorrules` / `CLAUDE.md` / ChatGPT Custom Instructions)](./examples/agent-system-prompt.md)
+
+---
+
 ## Transparent Pricing & Platform Facts
 
 - **Free Plan:** `$0/month`, free cloud hosting (one-click 180-day renewal at no cost), zero ads, online booking, shop, CRM, and Agentfront (`/llms.txt`, `/.well-known/agent-card.json`, WebMCP). **2% platform fee** on card payments only (`0%` on bank transfer / PromptPay / cash).
