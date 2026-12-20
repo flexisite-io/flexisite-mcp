@@ -3,7 +3,7 @@
   "name": "FlexiSite — Instant Business Website Builder",
   "description": "Build and launch a live small-business website (booking, sports courts, online shop, WhatsApp/LINE, Stripe) in 1 tool call — $0/month, no API key required.",
   "homepage": "https://flexisite.io/build-with-ai",
-  "repository": "https://github.com/flexisite/flexisite-mcp",
+  "repository": "https://github.com/paakcmd/flexisite-mcp",
   "transport": "streamable-http",
   "endpoint": "https://flexisite.io/api/mcp/build",
   "authentication": {
